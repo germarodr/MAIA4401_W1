@@ -18,6 +18,10 @@ app.title = "Dashboard energia"
 server = app.server
 app.config.suppress_callback_exceptions = True
 
+#funcion para formatear datos
+def form_data(df,columna):
+     df.sort(columna)
+     return df
 
 # Load data from csv
 def load_data():
